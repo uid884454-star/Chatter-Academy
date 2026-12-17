@@ -1,0 +1,10 @@
+{
+  "description": "Trains aspiring OFM chatters with lessons and assessments, then connects qualified candidates with agencies seeking skilled talent.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
